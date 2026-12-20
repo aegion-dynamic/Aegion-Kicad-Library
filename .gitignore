@@ -1,7 +1,6 @@
-# For PCBs designed using KiCad: https://www.kicad.org/
-# Format documentation: https://kicad.org/help/file-formats/
-
-# Temporary files
+# ==========================================
+# KiCad Temporary, Backup & Lock Files
+# ==========================================
 *.000
 *.bak
 *.bck
@@ -17,13 +16,22 @@ _autosave-*
 *-save.kicad_pcb
 fp-info-cache
 
-# Netlist files (exported from Eeschema)
-*.net
+# KiCad Library Lock Files (created when editing symbols/footprints)
+*.lck
+~*.lck
 
-# Autorouter files (exported from Pcbnew)
-*.dsn
-*.ses
+# ==========================================
+# Migration Backups & Archives
+# ==========================================
+Modules_BACKUP/
+*.zip
+*.rar
+*.7z
 
-# Exported BOM files
-*.xml
-*.csv
+# ==========================================
+# OS & Editor Junk Files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
